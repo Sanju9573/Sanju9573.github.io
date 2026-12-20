@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanjay Neela | Data & AI Engineer</title>
+<meta name="description" content="Data & AI Engineer: AWS data pipelines, RAG, LangGraph agents, MCP, and FastAPI on AWS ECS Fargate.">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--line:#334155}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 40px}
+h1{font-size:2.4rem;margin:0 0 6px}
+.role{color:var(--accent);font-weight:600;margin:0 0 16px}
+.lead{color:var(--muted);max-width:680px;margin:0 0 24px}
+.links a{display:inline-block;margin:0 10px 10px 0;padding:8px 16px;border:1px solid var(--line);border-radius:8px;color:var(--text)}
+.links a.primary{background:var(--accent);color:#0f172a;border-color:var(--accent);font-weight:600}
+section{padding:32px 0;border-top:1px solid var(--line)}
+h2{font-size:1.25rem;margin:0 0 18px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.75rem;padding:2px 9px;border-radius:999px;background:#0f172a;border:1px solid var(--line);color:var(--muted)}
+.job{margin-bottom:22px}
+.job h3{margin:0}.job .meta{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+ul{margin:6px 0 0;padding-left:20px}li{margin-bottom:4px}
+.skills p{margin:0 0 10px}.skills b{color:var(--text)}.skills{color:var(--muted)}
+footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Sanjay Neela</h1>
+<p class="role">Data &amp; AI Engineer &middot; AWS Certified Data Engineer &ndash; Associate</p>
+<p class="lead">I build production data pipelines on AWS at terabyte scale and apply that foundation to generative AI: RAG, LangGraph agents, MCP, LLM evals, and FastAPI deployment. Based in Naperville, Illinois.</p>
+<div class="links">
+<a class="primary" href="https://github.com/Sanju9573">GitHub</a>
+<a href="https://www.linkedin.com/in/sanjayneela/">LinkedIn</a>
+<a href="mailto:sanjayneelasn@gmail.com">Email</a>
+</div>
+</header>
+
+<section>
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">
+<h3><a href="https://github.com/Sanju9573/enterprise-rag-assistant">Enterprise RAG Knowledge Assistant</a></h3>
+<p>Ingests PDFs and manuals, retrieves with hybrid BM25 and vector search plus reranking, and answers with source citations. Includes a RAGAS evaluation harness.</p>
+<div class="tags"><span>GPT-4o</span><span>ChromaDB</span><span>FastAPI</span><span>RAGAS</span><span>Docker</span></div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/Sanju9573/agent-tool-calling-evals">AI Agent with Tool-Calling Evals</a></h3>
+<p>LangGraph agent with business tools via function calling and an MCP server. Validated arguments, capped retries, idempotent ticket creation, and an offline eval suite.</p>
+<div class="tags"><span>LangGraph</span><span>MCP</span><span>Pydantic</span><span>LangSmith</span><span>Pytest</span></div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/Sanju9573/production-ai-api-aws">Production AI API on AWS</a></h3>
+<p>Containerized FastAPI service on ECS Fargate with PostgreSQL chat history, GitHub Actions CI/CD, and CloudWatch monitoring.</p>
+<div class="tags"><span>FastAPI</span><span>ECS Fargate</span><span>ECR</span><span>GitHub Actions</span><span>CloudWatch</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Experience</h2>
+<div class="job">
+<h3>Data Engineer &middot; Argyll Infotech Inc (Contract)</h3>
+<div class="meta">Naperville, IL &middot; Jan 2024 &ndash; Present</div>
+<ul>
+<li>Build and operate ETL/ELT pipelines on AWS (S3, Glue, Redshift, Lambda, Athena) with Python, PySpark, SQL, Airflow, and Databricks, moving terabyte-scale data for analytics teams.</li>
+<li>Replaced multi-day manual data workflows with scheduled, automated Airflow pipelines that run in hours.</li>
+<li>Designed idempotent, rerun-safe pipelines with automated data quality and reconciliation checks.</li>
+<li>Act as informal technical lead: assign work, run standups, own delivery for the teams that consume the data.</li>
+</ul>
+</div>
+<div class="job">
+<h3>Data Engineer &middot; Infosys</h3>
+<div class="meta">Hyderabad, India &middot; Jun 2022 &ndash; May 2023</div>
+<ul>
+<li>Built ETL pipelines in Python and SQL that turned raw source data into analysis-ready datasets, with upstream data quality checks.</li>
+<li>Wrote and tuned SQL for extraction, transformation, and reporting.</li>
+<li>Worked with analysts and stakeholders to turn business requirements into reliable deliverables.</li>
+</ul>
+</div>
+</section>
+
+<section class="skills">
+<h2>Skills</h2>
+<p><b>Generative AI:</b> RAG, AI agents, LangGraph, LangChain, MCP, tool calling, embeddings, reranking, vector databases, LLM evaluation (RAGAS, LangSmith)</p>
+<p><b>Languages &amp; APIs:</b> Python, SQL, PySpark, FastAPI, REST, Pydantic, Pytest, PostgreSQL</p>
+<p><b>Data engineering:</b> ETL/ELT, Apache Spark, Airflow, Databricks, data quality and reconciliation, idempotent pipelines</p>
+<p><b>Cloud &amp; DevOps:</b> AWS (S3, Glue, Redshift, Lambda, Athena, ECS Fargate, ECR, CloudWatch), Docker, GitHub Actions</p>
+</section>
+
+<section>
+<h2>Education &amp; Certification</h2>
+<p>M.S. Business Analytics, Lewis University (2023 &ndash; 2025)<br>
+B.B.A., IBS Hyderabad (2019 &ndash; 2022)<br>
+AWS Certified Data Engineer &ndash; Associate (issued Jun 2026, valid through Jun 2029)</p>
+</section>
+
+<footer>Open to AI Engineer, Forward Deployed Engineer, and Data Engineer roles. &middot; <a href="mailto:sanjayneelasn@gmail.com">sanjayneelasn@gmail.com</a></footer>
+</div>
+</body>
+</html>
